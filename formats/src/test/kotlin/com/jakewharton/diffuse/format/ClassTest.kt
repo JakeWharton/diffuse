@@ -120,9 +120,10 @@ class ClassTest {
   class Dummy {
     var stringArray: Array<String> = emptyArray()
 
+    @Suppress("KotlinArrayToString")
     fun useArray() {
       val arr = stringArray
-      arr.toString()
+      val _ = arr.toString()
       arr.clone()
     }
 
